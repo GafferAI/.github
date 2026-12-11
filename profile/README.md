@@ -1,8 +1,8 @@
 # Gaffer
 
-Build winning combinations before they enter the pitch.
+Player behaviour data for football, delivered by API.
 
-Gaffer adds a new layer to football analysis: player compatibility, or how players fit together, even if they've never shared a pitch. Delivered by API.
+Gaffer models how players behave: their playing style, what they do on the pitch, and how they fit together with other players, even if they've never shared a pitch.
 
 ## SDKs
 
