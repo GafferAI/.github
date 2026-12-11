@@ -8,7 +8,7 @@ Gaffer models how players behave: their playing style, what they do on the pitch
 
 | Language | Repository | Install |
 | --- | --- | --- |
-| Python | [gaffer-python](https://github.com/GafferAI/gaffer-python) | `pip install git+https://github.com/GafferAI/gaffer-python.git@v1.0.0` |
+| Python | [gaffer-python](https://github.com/GafferAI/gaffer-python) | `pip install git+https://github.com/GafferAI/gaffer-python.git@v1.0.1` |
 | TypeScript | [gaffer-typescript](https://github.com/GafferAI/gaffer-typescript) | `npm install github:GafferAI/gaffer-typescript#v1.0.0` |
 
 ## Links
