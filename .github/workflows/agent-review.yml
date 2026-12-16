@@ -63,7 +63,7 @@ jobs:
             "agents": {
               "gaffer-review": {
                 "mode": "primary",
-                "steps": 50,
+                "steps": 100,
                 "permissions": [
                   { "action": "*", "resource": "*", "effect": "deny" },
                   { "action": "read", "resource": "*", "effect": "allow" },
@@ -93,12 +93,15 @@ jobs:
           network calls), compatibility problems (Python 3.9+ or Node 18+, breaking changes to the
           public API, new dependencies) and hand-edited generated files. Comment only on concrete problems, each on a
           line the diff adds or changes. Write only this JSON to /tmp/gaffer-agent/out/result.json:
-          {\"summary\": \"short overall verdict\", \"comments\": [{\"path\": \"file path\", \"line\": line number in the new file, \"body\": \"the problem\"}]}" > /dev/null
+          {\"summary\": \"short overall verdict\", \"comments\": [{\"path\": \"file path\", \"line\": line number in the new file, \"body\": \"the problem\"}]}
+          You have 90 steps. Write result.json as soon as you have a first verdict, and rewrite it whenever you find
+          more, so a review that runs out of steps still leaves its findings." > /dev/null
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: gaffer-agent-review
           path: /tmp/gaffer-agent/out/result.json
+          if-no-files-found: error
 
   post:
     needs: analyse
