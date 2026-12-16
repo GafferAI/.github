@@ -63,7 +63,7 @@ jobs:
             "agents": {
               "gaffer-review": {
                 "mode": "primary",
-                "steps": 30,
+                "steps": 50,
                 "permissions": [
                   { "action": "*", "resource": "*", "effect": "deny" },
                   { "action": "read", "resource": "*", "effect": "allow" },
